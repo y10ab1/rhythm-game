@@ -391,6 +391,18 @@ export async function analyzeAudio(samples, sr = ANALYSIS_SR, onProgress, opts =
   } else if (60 * fps / P > 200) {
     P *= 2;
   }
+  // Swing: swung 8ths (2/3 of a beat) fall on the 16th grid of a tempo 3/2 too fast (electro swing at 117
+  // read as 175). The kicks and snares then only fill every 1.5th beat of that grid; a comb at 1.5 P catches
+  // far more of them (swing ~2x, straight songs <= ~1.0). The chart then fills the beats with triplets.
+  {
+    const drumS = Float32Array.from(lowS, (v, i) => v + midS[i]);
+    const best = P2 => { let b = 0; for (let ph = 0; ph < P2; ph += 0.5) b = Math.max(b, combScore(drumS, P2, ph)); return b; };
+    if (60 * fps / (1.5 * P) >= 60 && best(1.5 * P) > best(P) * 1.4) {
+      const g = fitGrid(odfS, 60 * fps / (1.5 * P), fps);
+      P = g.P; phi = g.phi;
+      if (combScore(lowS, P, (phi + P / 2) % P) > combScore(lowS, P, phi) * 1.15) phi = (phi + P / 2) % P;
+    }
+  }
 
   // Fine phase: align the grid to the median of nearby strong onsets.
   const devs = [];

@@ -7,10 +7,10 @@ A browser-based 4-key rhythm game. Play the built-in songs (generated with Googl
 ## Features
 
 - **Upload your own songs** — MP3 / WAV / OGG / M4A / FLAC / MIDI (file picker or drag & drop). Songs and their analysis are kept in the browser (IndexedDB).
-- **Automatic beat detection** — multi-band spectral-flux onset detection, tempo estimation with octave / 2:3 correction, a sub-millisecond beat-grid fit and drift correction for live recordings.
+- **Automatic beat detection** — multi-band spectral-flux onset detection, tempo estimation with octave / 2:3 correction (and swing read as 3:2), a sub-millisecond beat-grid fit and drift correction for live recordings.
 - **4 difficulties per song** — Easy / Normal / Hard / Expert with a level number, generated from the detected onsets snapped to the beat grid (16ths, or triplets for swung music), with chords and hold notes.
 - **Gimmick notes** (Settings → 譜面 華麗 / 經典) — sweeps (Normal+: a staircase of steps along the melody), slides (Hard+: holds that bend into the next lane, the next key takes over) and scroll-speed changes per song section (Hard+, with a brake before the drop on Expert). Judging times never change.
-- **Built-in songs** — 孤夜's own song 《星空的歸途》 (music & lyrics: Luci, Gamania; from the [official MV](https://www.youtube.com/watch?v=S2Uni6OgNSU)), 10 Lyria 3.5 tracks in different styles (synthwave, reggaeton, city pop, funk/disco, nu-disco, K-pop, electro house, chiptune, pop-punk, drum & bass; 90–175 BPM).
+- **Built-in songs** — 孤夜's own song 《星空的歸途》 (music & lyrics: Luci, Gamania; from the [official MV](https://www.youtube.com/watch?v=S2Uni6OgNSU)), 16 Lyria 3.5 tracks in different styles (lo-fi hip hop, synthwave, reggaeton, city pop, funk/disco, nu-disco, electro swing, K-pop, symphonic rock, Japanese wa-fusion EDM, trance, electro house, chiptune, eurobeat, pop-punk, drum & bass; 85–175 BPM).
 - **Accurate timing** — the song clock follows the audio hardware clock (`getOutputTimestamp`, output latency compensated), input is judged at the event timestamp, not the frame time.
 - **Tutorial** (title screen) — tap, hold, sweep and slide one at a time: a small preview window plays each one by itself with one line on how to play it, then the player tries it; at the end, 校準打擊 fixes the offset when the hits were clearly early or late.
 - **Latency calibration** — tap-along calibration screen, plus a per-play suggestion based on your median hit offset.

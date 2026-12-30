@@ -93,6 +93,37 @@
     }
   },
   {
+    "id": "rainy-window",
+    "title": "Rainy Window",
+    "artist": "Lyria 3.5",
+    "genre": "Lo-fi Hip Hop",
+    "file": "rainy-window.mp3",
+    "color": "#9fb7c9",
+    "kind": "audio",
+    "lead": "rainy-window.lead.json",
+    "bpm": 85,
+    "duration": 115,
+    "preview": 31.12,
+    "levels": {
+      "easy": {
+        "level": 2,
+        "notes": 129
+      },
+      "normal": {
+        "level": 5,
+        "notes": 249
+      },
+      "hard": {
+        "level": 6,
+        "notes": 329
+      },
+      "expert": {
+        "level": 6,
+        "notes": 350
+      }
+    }
+  },
+  {
     "id": "neon-drift",
     "title": "Neon Drift",
     "artist": "Lyria 3.5",
@@ -217,6 +248,130 @@
     }
   },
   {
+    "id": "velvet-swing",
+    "title": "Velvet Swing",
+    "artist": "Lyria 3.5",
+    "genre": "Electro Swing",
+    "file": "velvet-swing.mp3",
+    "color": "#d4a85a",
+    "kind": "audio",
+    "lead": "velvet-swing.lead.json",
+    "bpm": 117,
+    "duration": 102,
+    "preview": 19.34,
+    "levels": {
+      "easy": {
+        "level": 3,
+        "notes": 136
+      },
+      "normal": {
+        "level": 6,
+        "notes": 264
+      },
+      "hard": {
+        "level": 9,
+        "notes": 396
+      },
+      "expert": {
+        "level": 10,
+        "notes": 430
+      }
+    }
+  },
+  {
+    "id": "crimson-horizon",
+    "title": "Crimson Horizon",
+    "artist": "Lyria 3.5",
+    "genre": "Symphonic Rock",
+    "file": "crimson-horizon.mp3",
+    "color": "#e0364f",
+    "kind": "audio",
+    "lead": "crimson-horizon.lead.json",
+    "bpm": 120,
+    "duration": 108,
+    "preview": 50.08,
+    "levels": {
+      "easy": {
+        "level": 3,
+        "notes": 151
+      },
+      "normal": {
+        "level": 6,
+        "notes": 316
+      },
+      "hard": {
+        "level": 10,
+        "notes": 488
+      },
+      "expert": {
+        "level": 12,
+        "notes": 581
+      }
+    }
+  },
+  {
+    "id": "sakura-shrine",
+    "title": "Sakura Shrine",
+    "artist": "Lyria 3.5",
+    "genre": "Wa-Fusion EDM",
+    "file": "sakura-shrine.mp3",
+    "color": "#ffa8c8",
+    "kind": "audio",
+    "lead": "sakura-shrine.lead.json",
+    "bpm": 130,
+    "duration": 135,
+    "preview": 100.38,
+    "levels": {
+      "easy": {
+        "level": 3,
+        "notes": 197
+      },
+      "normal": {
+        "level": 6,
+        "notes": 377
+      },
+      "hard": {
+        "level": 8,
+        "notes": 496
+      },
+      "expert": {
+        "level": 14,
+        "notes": 828
+      }
+    }
+  },
+  {
+    "id": "aurora-gate",
+    "title": "Aurora Gate",
+    "artist": "Lyria 3.5",
+    "genre": "Trance",
+    "file": "aurora-gate.mp3",
+    "color": "#6effb4",
+    "kind": "audio",
+    "lead": "aurora-gate.lead.json",
+    "bpm": 136,
+    "duration": 116,
+    "preview": 27.01,
+    "levels": {
+      "easy": {
+        "level": 3,
+        "notes": 177
+      },
+      "normal": {
+        "level": 6,
+        "notes": 336
+      },
+      "hard": {
+        "level": 9,
+        "notes": 466
+      },
+      "expert": {
+        "level": 12,
+        "notes": 617
+      }
+    }
+  },
+  {
     "id": "voltage-rush",
     "title": "Voltage Rush",
     "artist": "Lyria 3.5",
@@ -275,6 +430,37 @@
       "expert": {
         "level": 13,
         "notes": 615
+      }
+    }
+  },
+  {
+    "id": "turbo-heart",
+    "title": "Turbo Heart",
+    "artist": "Lyria 3.5",
+    "genre": "Eurobeat",
+    "file": "turbo-heart.mp3",
+    "color": "#4d7cff",
+    "kind": "audio",
+    "lead": "turbo-heart.lead.json",
+    "bpm": 155,
+    "duration": 115,
+    "preview": 31.66,
+    "levels": {
+      "easy": {
+        "level": 2,
+        "notes": 137
+      },
+      "normal": {
+        "level": 8,
+        "notes": 439
+      },
+      "hard": {
+        "level": 10,
+        "notes": 570
+      },
+      "expert": {
+        "level": 13,
+        "notes": 718
       }
     }
   },

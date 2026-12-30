@@ -88,6 +88,47 @@ SONGS = {
         "Latin percussion (congas, timbales, shakers), plucky synth and Spanish guitar melody "
         "and brass hits. Structure: intro, verse groove, chorus, breakdown, final chorus, outro."
     ),
+    "rainy-window": (
+        "A cozy lo-fi hip hop instrumental at exactly 84 BPM in 4/4. "
+        "Dusty boom-bap drums with a warm kick, crisp snare on beats 2 and 4 and lightly swung "
+        "hi-hats, mellow jazzy Rhodes chords, a round upright-style bass line, vinyl crackle and "
+        "a simple, singable muted-trumpet / flute lead melody. Structure: intro, theme A, theme B, "
+        "short break, theme A reprise, outro."
+    ),
+    "sakura-shrine": (
+        "A Japanese wa-fusion electronic dance instrumental at exactly 132 BPM in 4/4. "
+        "Punchy four-on-the-floor kick and claps layered with powerful taiko drum hits, "
+        "fast shamisen riffs, koto arpeggios, a shakuhachi-style lead melody over bright synth "
+        "chords and a driving bass. Structure: intro, verse, build-up, chorus drop, taiko break, "
+        "final chorus, outro."
+    ),
+    "turbo-heart": (
+        "A high-speed 1990s eurobeat instrumental at exactly 156 BPM in 4/4. "
+        "Pounding four-on-the-floor kick, sharp snare on 2 and 4, octave-jumping off-beat bass, "
+        "stabbing synth brass, fast arpeggiated synths and a soaring, catchy synth lead melody. "
+        "Structure: intro riff, verse, pre-chorus, chorus, synth solo, final chorus, outro riff."
+    ),
+    "aurora-gate": (
+        "An uplifting euphoric trance instrumental at exactly 138 BPM in 4/4. "
+        "Driving four-on-the-floor kick, open hi-hats on the off-beats, rolling off-beat bass, "
+        "gated supersaw chords, a plucky sixteenth-note arpeggio and a big anthemic supersaw lead "
+        "melody. Structure: intro, build-up, first drop, melodic breakdown with piano, "
+        "snare-roll build-up, final euphoric drop, outro."
+    ),
+    "velvet-swing": (
+        "A playful electro swing instrumental at exactly 128 BPM in 4/4 with a swing feel. "
+        "Punchy house kick on every beat, crisp snare/claps on 2 and 4, swinging hi-hats, "
+        "walking double bass, 1930s big-band horn section riffs, jazzy clarinet lead melody, "
+        "stride piano and vintage scratchy vinyl samples. Structure: intro, verse, horn chorus, "
+        "clarinet solo, breakdown, final chorus, outro."
+    ),
+    "crimson-horizon": (
+        "An epic anime-opening style symphonic rock instrumental at exactly 180 BPM in 4/4. "
+        "Fast driving live drums with double-kick fills and loud snare backbeats, distorted "
+        "guitar riffs, a galloping bass, sweeping orchestral strings and brass, piano runs and "
+        "a heroic, memorable lead guitar melody. Structure: intro riff, verse, pre-chorus, "
+        "big chorus, guitar solo, final chorus, ending hit."
+    ),
 }
 
 
